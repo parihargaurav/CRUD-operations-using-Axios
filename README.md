@@ -1,16 +1,38 @@
-# React + Vite
+# CRUD with Axios and React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple CRUD (Create, Read, Update, Delete) application built with Axios and React.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Create a new post
+- Read all posts
+- Update a post
+- Delete a post
 
-## React Compiler
+## Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone the repository
+2. Run `npm install` to install all dependencies
+3. Run `npm start` to start the application
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Axios for making API requests
+- React for building the user interface
+- Vite for building and serving the application
+
+## API Endpoints
+
+- `GET /posts`: Get all posts
+- `POST /posts`: Create a new post
+- `PUT /posts/:id`: Update a post
+- `DELETE /posts/:id`: Delete a post
+
+## How to Use
+
+1. Open the application in your web browser
+2. Click on the "Create Post" button to create a new post
+3. Enter the title and body of the post and click on the "Submit" button
+4. To read all posts, click on the "Get Posts" button
+5. To update a post, click on the "Edit" button next to the post you want to update
+6. To delete a post, click on the "Delete" button next to the post you want to delete
